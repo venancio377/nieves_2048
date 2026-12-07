@@ -83,26 +83,6 @@ flutter test test/motor_2048_test.dart
 
 ![Fase 1 en verde](capturas/fases/fase_01_verde.png)
 
-### Ronda 2. Fusionar pares adyacentes iguales
-
-**Código:** `lib/logica/motor_2048.dart`
-
-**Pruebas:** `test/motor_2048_test.dart`
-
-```bash
-flutter test test/motor_2048_test.dart
-```
-
-### Ronda 3. Mover una fila completa hacia la izquierda
-
-**Código:** `lib/logica/motor_2048.dart`
-
-**Pruebas:** `test/motor_2048_test.dart`
-
-```bash
-flutter test test/motor_2048_test.dart
-```
-
 ### Ronda 4. Mover la cuadrícula completa hacia la izquierda
 
 **Código:** `lib/logica/grid.dart`
@@ -121,56 +101,6 @@ flutter test test/grid_test.dart
 
 ![Fase 4 en verde](capturas/fases/fase_04_verde.png)
 
-### Ronda 5. Mover hacia la derecha (reutilizando la lógica base)
-
-**Código:** `lib/logica/grid.dart`
-
-**Pruebas:** `test/grid_test.dart`
-
-```bash
-flutter test test/grid_test.dart
-```
-
-### Ronda 6. Mover arriba y abajo (transponer la cuadrícula)
-
-**Código:** `lib/logica/grid.dart`
-
-**Pruebas:** `test/grid_test.dart`
-
-```bash
-flutter test test/grid_test.dart
-```
-
-### Ronda 7. Agregar una ficha nueva al azar
-
-**Código:** `lib/logica/grid.dart`
-
-**Pruebas:** `test/grid_test.dart`
-
-```bash
-flutter test test/grid_test.dart
-```
-
-### Ronda 8. Detectar si ya no hay movimientos posibles
-
-**Código:** `lib/logica/grid.dart`
-
-**Pruebas:** `test/grid_test.dart`
-
-```bash
-flutter test test/grid_test.dart
-```
-
-### Ronda 9. Detectar la victoria
-
-**Código:** `lib/logica/grid.dart`
-
-**Pruebas:** `test/grid_test.dart`
-
-```bash
-flutter test test/grid_test.dart
-```
-
 ### Ronda 10. MotorJuego: integrar todo (puntaje, turnos, victoria/derrota)
 
 **Código:** `lib/logica/direccion.dart`, `lib/logica/estado_juego.dart`, `lib/logica/motor_juego.dart`
@@ -188,20 +118,6 @@ flutter test test/motor_juego_test.dart
 🟢 **Verde** (con el código de la ronda la prueba pasa)
 
 ![Fase 10 en verde](capturas/fases/fase_10_verde.png)
-
-### Ronda 11. Prueba de integración: una partida completa
-
-**Pruebas:** `test/motor_juego_test.dart`
-
-```bash
-flutter test test/motor_juego_test.dart
-```
-
-### Ronda 12. La interfaz gráfica: degradados de color y animaciones
-
-**Código:** `lib/presentation/juego_screen.dart`, `lib/main.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
 
 ### Suite completa en verde
 
